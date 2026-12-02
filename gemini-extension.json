@@ -1,0 +1,6 @@
+{
+  "name": "agent-research",
+  "version": "0.1.0",
+  "description": "Conventions for research run by coding agents: pre-registered experiments with a skeptic check and a frozen judge, a knowledge base agents keep current, a research map that shows the gaps, and an orchestrator that runs many agents on one machine.",
+  "contextFileName": "GEMINI.md"
+}

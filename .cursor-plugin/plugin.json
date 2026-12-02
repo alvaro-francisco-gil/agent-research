@@ -1,0 +1,12 @@
+{
+  "name": "agent-research",
+  "displayName": "Agent research",
+  "version": "0.1.0",
+  "description": "Conventions for research run by coding agents: pre-registered experiments with a skeptic check and a frozen judge, a knowledge base agents keep current, a research map that shows the gaps, and an orchestrator that runs many agents on one machine.",
+  "author": { "name": "Alvaro Francisco Gil" },
+  "homepage": "https://github.com/alvaro-francisco-gil/agent-research",
+  "repository": "https://github.com/alvaro-francisco-gil/agent-research",
+  "license": "MIT",
+  "keywords": ["research", "experiments", "agents", "orchestration"],
+  "skills": "./skills/"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "agent-research",
+  "description": "Research conventions for coding agents.",
+  "owner": { "name": "Alvaro Francisco Gil" },
+  "plugins": [
+    {
+      "name": "agent-research",
+      "description": "Conventions for research run by coding agents: pre-registered experiments with a skeptic check and a frozen judge, a knowledge base agents keep current, a research map that shows the gaps, and an orchestrator that runs many agents on one machine. Pure convention: Markdown skills, no scripts.",
+      "source": "./",
+      "category": "workflow",
+      "homepage": "https://github.com/alvaro-francisco-gil/agent-research"
+    }
+  ]
+}
